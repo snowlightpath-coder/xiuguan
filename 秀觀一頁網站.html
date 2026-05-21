@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秀顧居家好食 - 您最信賴的遠距長輩照顧餐</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #E07A5F;    /* 溫暖夕陽橘 */
+            --secondary: #F4F1DE;  /* 柔和米白 */
+            --dark: #3D405B;       /* 深藍灰 */
+            --green: #81B29A;      /* 新鮮蔬菜綠 */
+            --accent: #F2CC8F;     /* 溫馨暖黃 */
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Noto Sans TC', sans-serif; }
+        body { background-color: var(--secondary); color: var(--dark); line-height: 1.8; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header */
+        header { background-color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 20px 0; position: sticky; top: 0; z-index: 100; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); letter-spacing: 1px; }
+        
+        /* Hero Section */
+        .hero { padding: 80px 0; background: linear-gradient(135deg, #FFF 0%, var(--accent) 100%); text-align: center; }
+        .hero h1 { font-size: 42px; color: var(--dark); margin-bottom: 20px; font-weight: 700; }
+        .hero h1 span { color: var(--primary); }
+        .hero p { font-size: 20px; color: #666; max-width: 800px; margin: 0 auto 40px auto; }
+        .btn-main { display: inline-block; background-color: var(--primary); color: white; padding: 15px 40px; border-radius: 30px; font-size: 18px; font-weight: 500; text-decoration: none; box-shadow: 0 4px 15px rgba(224,122,95,0.4); transition: transform 0.2s; }
+        .btn-main:hover { transform: translateY(-2px); }
+
+        /* Features Section */
+        .features { padding: 80px 0; background-color: white; }
+        .section-title { text-align: center; font-size: 32px; color: var(--dark); margin-bottom: 50px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 4px; background-color: var(--primary); margin: 15px auto 0 auto; border-radius: 2px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .card { background-color: var(--secondary); padding: 40px; border-radius: 20px; text-align: center; border: 1px solid rgba(0,0,0,0.03); }
+        .card .icon { font-size: 48px; color: var(--green); margin-bottom: 20px; }
+        .card h3 { font-size: 22px; margin-bottom: 15px; color: var(--dark); }
+        
+        /* CTA Section */
+        .cta { padding: 80px 0; background-color: var(--dark); color: white; text-align: center; }
+        .cta h2 { font-size: 36px; margin-bottom: 20px; }
+        .cta p { font-size: 18px; margin-bottom: 40px; color: #cbd5e1; }
+        .btn-cta { display: inline-block; background-color: var(--accent); color: var(--dark); padding: 15px 40px; border-radius: 30px; font-size: 18px; font-weight: 700; text-decoration: none; }
+        
+        /* Footer */
+        footer { background-color: #2b2d42; color: #94a3b8; padding: 30px 0; text-align: center; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo"><i class="fa-solid fa-heart-pulse"></i> 秀顧居家好食</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>你在外打拼，長輩的晚餐<span>「秀顧」幫你顧</span></h1>
+            <p>專為遠距子女設計的長輩餐飲系統。我們將鮮切優廚的專業，轉換為軟嫩易吞嚥的營養溫馨餐，透過異地配送，幫您把孝心與健康送到台中爸媽的餐桌上。</p>
+            <a href="#order" class="btn-main"><i class="fa-brands fa-line"></i> 立即加入 LINE 諮詢</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">兩大核心服務，顧全全家健康</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>秀餐系統</h3>
+                    <p>專業食材轉換技術，將少油、低鹽的家常美味，做成適合長輩咀嚼與吞嚥的軟質餐點，大人吃得開心，長輩咬得動。</p>
+                </div>
+                <div class="card">
+                    <div class="icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>顧全系統</h3>
+                    <p>專為遠距家庭設計的配送體系。即使您人在台北，一通 LINE 訊息，我們就把剛出鍋的熱騰騰餐點，準時送到台中的老家。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="order">
+        <div class="container">
+            <h2>24小時 AI 客服助理上線中</h2>
+            <p>我們的一頁式大漏斗官網已與 LINE OA 智慧串接。現在就點擊下方按鈕，填寫基本需求，或直接進入 LINE 與我們的智慧客服助理規劃長輩的每週菜單。</p>
+            <a href="https://line.me" target="_blank" class="btn-cta"><i class="fa-solid fa-file-pen"></i> 填寫需求表單（CRM 串接）</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 秀顧居家好食 - OPC 營運改版計畫成果展示 | 南培中心 Day 06</p>
+        </div>
+    </footer>
+
+</body>
+</html>
